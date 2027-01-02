@@ -1,5 +1,11 @@
 # Changes
 
+## 0.1.1
+
+- New in Settings: **Use while driving**. Off at first. Once turned on, the whole app can be used while the car moves, and the choice is kept
+- Search results show their posters. Before, most servers did not hand them out. They come from TMDB directly, and **Posters** in Settings turns them off
+- Neither was tried in a car yet
+
 ## 0.1.0
 
 - First version: library, details, adding, choosing releases, upcoming, queue, history, missing and server state of a Radarr server

@@ -7,22 +7,24 @@ An unofficial, free and open source client, not affiliated with Sonarr, Tailscal
 ![The library](images/library.png)
 ![Details](images/title.png)
 ![A season](images/season.png)
+![Search results](images/found.png)
 ![Add](images/add.png)
 ![Choose a release](images/releases.png)
 ![Upcoming](images/upcoming.png)
 ![The queue](images/activity.png)
-![Missing](images/missing.png)
 ![The server](images/system.png)
 ![The tile on the home screen](images/tile.png)
 ![While driving](images/driving.png)
 ![Locked with a PIN](images/pin.png)
 
 > [!WARNING]
-> **Tried in a car with an IHU 3.2, not in depth:** it opens, the server, API key and Senscale can be set up, and the screens look right and move smoothly. Not confirmed in a car yet: a connection to a real Sonarr, directly or through Senscale, the PIN, the lock while driving, and IHU 3.0 and 3.1. Those were tested only in an emulator, against a made-up server. Installing unofficial software can permanently damage your car's head unit. You use it at your own risk.
+> **0.1.0 was tried in a car with an IHU 3.2, not in depth:** it opens, the server, API key and Senscale can be set up, and the screens look right and move smoothly. Not confirmed in a car yet: what is new in 0.1.1, a connection to a real Sonarr, directly or through Senscale, the PIN, the lock while driving, and IHU 3.0 and 3.1. Those were tested only in an emulator, against a made-up server. Installing unofficial software can permanently damage your car's head unit. You use it at your own risk.
 
-## New in 0.1.0
+## New in 0.1.1
 
-- The first version
+- **Use while driving**, in Settings: off at first, and kept once you turn it on
+- **Search results show their posters.** They come from TheTVDB directly, not through your server. **Posters** in Settings turns them off
+- Neither was tried in a car yet
 
 ## What it does
 
@@ -63,13 +65,15 @@ Then press **Read from a USB stick**, and delete the file afterwards.
 
 Only numbers can be seen, and nothing can be pressed: how much is in the queue and how much is missing. Lists, posters and the keyboard wait until the car is parked.
 
+To use the whole app then, too, turn on **Settings**, **Use while driving**. The choice is kept until you turn it off.
+
 ## Good to know
 
 - The API key gives full control over Sonarr. It is stored on the unit, unencrypted, and other homebrew apps could read it. The PIN keeps people out of the app, but encrypts nothing
 - With `http://` and without Senscale the key travels unencrypted. The app says so
 - If Senscale is off, the app says so. It never goes round it
 - **Forget the server** before you give the car away
-- No telemetry. It speaks with your server only
+- No telemetry. It speaks with your server only, and with TheTVDB for the posters of search results
 
 ## What it does not do
 
